@@ -4,7 +4,7 @@ import {
   Check, Headphones, Play, HeartHandshake, Dumbbell
 } from "lucide-react";
 
-export default function ConciliaLanding() {
+export default function ConziliaLanding() {
   const [tab, setTab] = useState("meditaciones");
   const [faqOpen, setFaqOpen] = useState({});
   const [showRedeem, setShowRedeem] = useState(false);
@@ -18,7 +18,7 @@ export default function ConciliaLanding() {
           <div className="flex items-center gap-2">
             <div className="h-8 w-8 rounded-2xl bg-gradient-to-tr from-indigo-500 to-violet-500 grid place-items-center text-white font-bold">N</div>
             <span className="font-semibold tracking-tight">Nutraceutics SA</span>
-            <span className="ml-2 inline-flex items-center rounded-full bg-slate-100 px-2 py-0.5 text-xs">Concilia®</span>
+            <span className="ml-2 inline-flex items-center rounded-full bg-slate-100 px-2 py-0.5 text-xs">Conzilia®</span>
           </div>
           <nav className="hidden md:flex items-center gap-6 text-sm">
             <a href="#producto" className="hover:text-indigo-600">Producto</a>
@@ -30,7 +30,7 @@ export default function ConciliaLanding() {
           </nav>
           <div className="flex items-center gap-3">
             <button onClick={()=>setShowLogin(true)} className="hidden sm:inline-flex rounded-2xl px-3 py-2 hover:bg-slate-100">Iniciar sesión</button>
-            <a href="#planes" className="rounded-2xl bg-indigo-600 text-white px-4 py-2">Comprar Concilia</a>
+            <a href="#planes" className="rounded-2xl bg-indigo-600 text-white px-4 py-2">Comprar Conzilia</a>
           </div>
         </div>
       </header>
@@ -42,7 +42,7 @@ export default function ConciliaLanding() {
           <div>
             <span className="inline-block mb-4 rounded-full bg-indigo-600 text-white text-xs px-2 py-1">Nuevo</span>
             <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-slate-900">
-              Duerme mejor. Vive mejor. <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-violet-500">Concilia®</span>
+              Duerme mejor. Vive mejor. <span className="text-transparent bg-clip-text bg-gradient-to-r from-indigo-600 to-violet-500">Conzilia®</span>
             </h1>
             <p className="mt-4 text-lg text-slate-600 max-w-prose">
               Tu compra desbloquea <strong>meditaciones diarias</strong>, <strong>clases de yoga</strong> y <strong>playlists</strong> mientras dure el tratamiento.
@@ -63,7 +63,7 @@ export default function ConciliaLanding() {
               <div className="w-full h-full rounded-2xl border border-slate-200 grid place-items-center text-center">
                 <div>
                   <div className="text-6xl">🛌</div>
-                  <p className="mt-2 text-slate-500">Aquí irá el render del estuche Concilia®</p>
+                  <p className="mt-2 text-slate-500">Aquí irá el render del estuche Conzilia®</p>
                 </div>
               </div>
             </div>
@@ -78,7 +78,7 @@ export default function ConciliaLanding() {
       <section id="producto" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="grid lg:grid-cols-3 gap-6">
           {[
-            {t:"¿Qué es Concilia®?", d:"Fórmula nutracéutica para apoyar la conciliación del sueño y el descanso reparador. Integrado con hábitos saludables y psicoeducación."},
+            {t:"¿Qué es Conzilia®?", d:"Fórmula nutracéutica para apoyar la conciliación del sueño y el descanso reparador. Integrado con hábitos saludables y psicoeducación."},
             {t:"¿Cómo funciona?", d:"Principios activos + acompañamiento digital (meditaciones, yoga suave, playlists) para reforzar higiene del sueño."},
             {t:"¿Qué incluye la compra?", d:"Meditaciones diarias, 1 clase de yoga a la semana y playlists durante el período del tratamiento."},
           ].map((c,i)=>(
@@ -114,7 +114,7 @@ export default function ConciliaLanding() {
       <section id="programa" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
         <div className="grid md:grid-cols-3 gap-6">
           {[
-            {step:"1", title:"Compra Concilia®", desc:"Recibe tu código de acceso para el período del tratamiento."},
+            {step:"1", title:"Compra Conzilia®", desc:"Recibe tu código de acceso para el período del tratamiento."},
             {step:"2", title:"Activa tu programa", desc:"Crea tu cuenta y elige 21/30/60 días."},
             {step:"3", title:"Sigue la guía", desc:"Meditaciones diarias, yoga semanal y playlists nocturnas."},
           ].map((s)=>(
@@ -130,7 +130,7 @@ export default function ConciliaLanding() {
 
       {/* Ficha técnica */}
       <section id="ficha" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <h2 className="text-3xl font-bold tracking-tight">Ficha técnica de Concilia®</h2>
+        <h2 className="text-3xl font-bold tracking-tight">Ficha técnica de Conzilia®</h2>
         <div className="grid lg:grid-cols-5 gap-6 mt-6">
           <div className="rounded-2xl border border-slate-200 bg-white p-6 lg:col-span-2">
             <h3 className="font-semibold text-lg">Ingredientes (por porción)</h3>
@@ -208,7 +208,7 @@ export default function ConciliaLanding() {
 
           {/* Renovando */}
           <div className="rounded-2xl border border-slate-200 bg-white p-6">
-            <h3 className="font-semibold text-lg">Renovando Concilia®</h3>
+            <h3 className="font-semibold text-lg">Renovando Conzilia®</h3>
             <p className="text-3xl font-bold mt-1">Incluido <span className="text-base font-normal text-slate-500">con tu compra</span></p>
             <ul className="mt-2 text-slate-600 space-y-2 text-sm">
               <li className="flex gap-2"><Check className="h-5 w-5 text-indigo-600"/> Reactivas acceso 21–60 días</li>
@@ -216,7 +216,7 @@ export default function ConciliaLanding() {
               <li className="flex gap-2"><Check className="h-5 w-5 text-indigo-600"/> Soporte prioritario</li>
             </ul>
             <a href="#planes" className="w-full inline-block text-center rounded-2xl mt-4 bg-slate-900 text-white py-2">
-              Comprar Concilia®
+              Comprar Conzilia®
             </a>
           </div>
         </div>
@@ -227,7 +227,7 @@ export default function ConciliaLanding() {
         <div className="grid lg:grid-cols-2 gap-6 items-start">
           <div className="rounded-2xl border border-slate-200 bg-white p-6">
             <h3 className="font-semibold text-lg">Canjear acceso con tu compra</h3>
-            <p className="text-slate-600 text-sm mt-2">Ingresa el código que recibiste al comprar Concilia®.</p>
+            <p className="text-slate-600 text-sm mt-2">Ingresa el código que recibiste al comprar Conzilia®.</p>
             <button onClick={()=>setShowRedeem(true)} className="rounded-2xl mt-4 bg-indigo-600 text-white px-4 py-2">Canjear acceso</button>
           </div>
           <div className="rounded-2xl border border-slate-200 bg-white p-6">
@@ -246,7 +246,7 @@ export default function ConciliaLanding() {
             {q:"¿Cuánto dura el acceso incluido?", a:"21/30/60 días según el plan que elijas al activar tu programa."},
             {q:"¿Necesito experiencia previa?", a:"No. Todo el contenido es para principiantes con variantes seguras."},
             {q:"¿Cómo recibo mi acceso?", a:"Con tu compra llega un código y enlace para crear tu cuenta."},
-            {q:"¿Concilia® reemplaza tratamiento médico?", a:"No. Es apoyo nutracéutico y de hábitos. Consulta a un profesional si tienes una condición médica."},
+            {q:"¿Conzilia® reemplaza tratamiento médico?", a:"No. Es apoyo nutracéutico y de hábitos. Consulta a un profesional si tienes una condición médica."},
           ].map((item, i)=>(
             <div key={i} className="rounded-xl border border-slate-200 bg-white">
               <button
@@ -299,7 +299,7 @@ export default function ConciliaLanding() {
             </ul>
           </div>
         </div>
-        <div className="text-center text-xs text-slate-500 pb-8">© {new Date().getFullYear()} Nutraceutics SA. Concilia® es una marca registrada.</div>
+        <div className="text-center text-xs text-slate-500 pb-8">© {new Date().getFullYear()} Nutraceutics SA. Conzilia® es una marca registrada.</div>
       </footer>
 
       {/* Modal Canjear */}

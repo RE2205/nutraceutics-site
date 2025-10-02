@@ -1,6 +1,6 @@
-import ConciliaLanding from "./ConciliaLanding";
+import ConziliaLanding from "./ConziliaLanding";
 
 export default function App() {
-  return <ConciliaLanding />;
+  return <ConziliaLanding />;
 }
 
